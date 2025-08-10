@@ -34,10 +34,10 @@ app.get("/", (request, response) => {
 })
 
 // --------------- Middlewares (Routes) ---------------
-app.use("/", mainRoute);
-// app.use("/api/v1/", mainRoute);
+app.use("/api/v1/", mainRoute);
 
 // --------------- Middlewares (Error Handler) ---------------
 app.use(Errorhandler);
 
 export { app };
+
